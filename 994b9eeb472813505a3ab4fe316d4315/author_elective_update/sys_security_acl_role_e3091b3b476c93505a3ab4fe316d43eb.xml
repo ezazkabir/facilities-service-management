@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 13:20:23</sys_created_on>
+        <sys_id>e3091b3b476c93505a3ab4fe316d43eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1951923_facili_0_facilities_repair.x_1951923_facili_0.admin</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_security_acl display_value="x_1951923_facili_0_facilities_repair">ab091b3b476c93505a3ab4fe316d43aa</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_e3091b3b476c93505a3ab4fe316d43eb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 13:20:23</sys_updated_on>
+        <sys_user_role display_value="x_1951923_facili_0.admin" name="x_1951923_facili_0.admin">214b9eeb472813505a3ab4fe316d4340</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</application>
+        <file_path/>
+        <instance_id>9408f14393954794c4e8ddd548373cc4</instance_id>
+        <instance_name>dev402502</instance_name>
+        <merge_base/>
+        <name>sys_security_acl_role_e3091b3b476c93505a3ab4fe316d43eb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-21 13:20:23</sys_created_on><sys_id>e3091b3b476c93505a3ab4fe316d43eb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1951923_facili_0_facilities_repair.x_1951923_facili_0.admin</sys_name><sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package><sys_policy/><sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope><sys_security_acl display_value="x_1951923_facili_0_facilities_repair">ab091b3b476c93505a3ab4fe316d43aa</sys_security_acl><sys_update_name>sys_security_acl_role_e3091b3b476c93505a3ab4fe316d43eb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-21 13:20:23</sys_updated_on><sys_user_role display_value="x_1951923_facili_0.admin" name="x_1951923_facili_0.admin">214b9eeb472813505a3ab4fe316d4340</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1997489086</payload_hash>
+        <record_name>x_1951923_facili_0_facilities_repair.x_1951923_facili_0.admin</record_name>
+        <reverted_from/>
+        <source>a17ddeef472813505a3ab4fe316d438c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 13:20:24</sys_created_on>
+        <sys_id>e7091b3b476c93505a3ab4fe316d43f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1fe43e2410000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 13:20:24</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>a7091b3b2e6c935038596d93fc67e2f3</update_guid>
+        <update_guid_history>a7091b3b2e6c935038596d93fc67e2f3:-1997489086</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1951923_facili_0_facilities_repair.x_1951923_facili_0.admin">1b6f80c04734d3505a3ab4fe316d4394</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 17:17:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>a6cdb73fffba47a89d0de4fcafe7c490</sys_id>
+        <sys_metadata>e3091b3b476c93505a3ab4fe316d43eb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1951923_facili_0_facilities_repair.x_1951923_facili_0.admin</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_parent display_value="x_1951923_facili_0_facilities_repair">ab091b3b476c93505a3ab4fe316d43aa</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_scope_delete display_value="">9b0d114ed783485493fdea4f3f0153a4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_e3091b3b476c93505a3ab4fe316d43eb</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_e3091b3b476c93505a3ab4fe316d43eb">e7091b3b476c93505a3ab4fe316d43f4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 17:17:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

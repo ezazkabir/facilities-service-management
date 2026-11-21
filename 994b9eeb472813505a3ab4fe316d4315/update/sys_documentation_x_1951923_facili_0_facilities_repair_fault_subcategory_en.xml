@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="fault_subcategory" label="Fault Subcategory" language="en" table="x_1951923_facili_0_facilities_repair">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>fault_subcategory</element>
+            <help/>
+            <hint/>
+            <label>Fault Subcategory</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:35:23</sys_created_on>
+            <sys_mod_count>5</sys_mod_count>
+            <sys_name>Fault Subcategory</sys_name>
+            <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+            <sys_update_name>sys_documentation_x_1951923_facili_0_facilities_repair_fault_subcategory_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:45:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>LAKekD/9vGviG40aqCHn92T/TLGeotc55Amr3kCxhww=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1951923_facili_0.technician</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>technician</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 17:09:27</sys_created_on>
+        <sys_id>047d80cc47f0d3505a3ab4fe316d4378</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1951923_facili_0.technician</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>sys_user_role_047d80cc47f0d3505a3ab4fe316d4378</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 17:09:27</sys_updated_on>
+    </sys_user_role>
+</record_update>

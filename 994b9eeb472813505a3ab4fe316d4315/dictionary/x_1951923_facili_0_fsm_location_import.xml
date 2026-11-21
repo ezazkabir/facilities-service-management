@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3a8da3734720d3505a3ab4fe316d434e" extends="sys_import_set_row" label="FSM Location Import" max_length="40" name="x_1951923_facili_0_fsm_location_import" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=parent" label="parent" max_length="40" name="u_parent" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=ï»¿name" label="ï»¿name" max_length="40" name="u_rplcd_n_ascii_298282939" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=city" label="city" max_length="40" name="u_city" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=seed_type" label="seed_type" max_length="40" name="u_seed_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=country" label="country" max_length="40" name="u_country" type="string"/>
+    </element>
+</database>

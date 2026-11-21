@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5c42f7fb4720d3505a3ab4fe316d430b" extends="sys_import_set_row" label="FSM Equipment Import" max_length="40" name="x_1951923_facili_0_fsm_equipment_import" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=equipment_type" label="equipment_type" max_length="40" name="u_equipment_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=criticality" label="criticality" max_length="40" name="u_criticality" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=ï»¿name" label="ï»¿name" max_length="40" name="u_rplcd_n_ascii_298282939" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=serial_number" label="serial_number" max_length="40" name="u_serial_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=fault_category" label="fault_category" max_length="40" name="u_fault_category" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=location" label="location" max_length="40" name="u_location" type="string"/>
+    </element>
+</database>
