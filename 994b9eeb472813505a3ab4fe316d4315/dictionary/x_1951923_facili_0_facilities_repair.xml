@@ -12,7 +12,7 @@
         <element label="Workaround Available" max_length="40" name="workaround_available" type="boolean"/>
         <element label="Estimated Cost" max_length="38" name="estimated_cost" type="decimal"/>
         <element label="Emergency" max_length="40" name="emergency" type="boolean"/>
-        <element choice="3" label="Safety Risk" max_length="40" name="safety_risk" type="choice">
+        <element choice="3" default="none" label="Safety Risk" max_length="40" name="safety_risk" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Potential hazard" sequence="1" value="potential_hazard"/>
                 <element inactive_on_update="false" label="Immediate danger" sequence="2" value="immediate_danger"/>
