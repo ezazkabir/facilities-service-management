@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>View and manage all facilities repairs</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1951923_facili_0.fsm_manager</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>fsm_manager</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 16:55:07</sys_created_on>
+        <sys_id>522a840847f0d3505a3ab4fe316d430d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1951923_facili_0.fsm_manager</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>sys_user_role_522a840847f0d3505a3ab4fe316d430d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 16:55:07</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</application>
+        <file_path/>
+        <instance_id>9408f14393954794c4e8ddd548373cc4</instance_id>
+        <instance_name>dev402502</instance_name>
+        <merge_base/>
+        <name>sys_user_role_522a840847f0d3505a3ab4fe316d430d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>View and manage all facilities repairs</description><elevated_privilege>false</elevated_privilege><federated_id/><grantable>true</grantable><includes_roles/><name>x_1951923_facili_0.fsm_manager</name><scoped_admin>false</scoped_admin><suffix>fsm_manager</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-21 16:55:07</sys_created_on><sys_id>522a840847f0d3505a3ab4fe316d430d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1951923_facili_0.fsm_manager</sys_name><sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package><sys_policy/><sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope><sys_update_name>sys_user_role_522a840847f0d3505a3ab4fe316d430d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-21 16:55:07</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>2027998726</payload_hash>
+        <record_name>x_1951923_facili_0.fsm_manager</record_name>
+        <reverted_from/>
+        <source>a17ddeef472813505a3ab4fe316d438c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 16:55:07</sys_created_on>
+        <sys_id>093ac40847f0d3505a3ab4fe316d43b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1ff08769b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 16:55:07</sys_updated_on>
+        <type>Role</type>
+        <update_guid>c53ac40860f0d350679e045714f418b2</update_guid>
+        <update_guid_history>c53ac40860f0d350679e045714f418b2:2027998726</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1951923_facili_0.fsm_manager">e92d4c8c47f0d3505a3ab4fe316d4355</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-21 17:08:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>957412f907cf4b95901172bc99fa3921</sys_id>
+        <sys_metadata>522a840847f0d3505a3ab4fe316d430d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1951923_facili_0.fsm_manager</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_scope_delete display_value="">9b0d114ed783485493fdea4f3f0153a4</sys_scope_delete>
+        <sys_update_name>sys_user_role_522a840847f0d3505a3ab4fe316d430d</sys_update_name>
+        <sys_update_version display_value="sys_user_role_522a840847f0d3505a3ab4fe316d430d">093ac40847f0d3505a3ab4fe316d43b3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-21 17:08:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

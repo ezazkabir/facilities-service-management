@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="fault_subcategory" table="x_1951923_facili_0_facilities_repair" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>fault_subcategory</element>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:35:24</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>fault_subcategory</sys_name>
+            <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+            <sys_update_name>sys_choice_x_1951923_facili_0_facilities_repair_fault_subcategory</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:35:24</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>electrical</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Lighting Failure</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:41:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:45:27</sys_updated_on>
+            <value>lighting_failure</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>other</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:35:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:30</sys_updated_on>
+            <value>other_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>electrical</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Power Outage</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:38</sys_updated_on>
+            <value>power_outage</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>electrical</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Socket/Switch Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:48:10</sys_updated_on>
+            <value>socket_switch_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>electrical</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Wiring Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:48:27</sys_updated_on>
+            <value>wiring_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>plumbing</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Water Leak</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:48:42</sys_updated_on>
+            <value>water_leak</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>plumbing</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Blocked Drain</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:49:18</sys_updated_on>
+            <value>blocked_drain</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>plumbing</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Toilet Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:49:29</sys_updated_on>
+            <value>toilet_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>plumbing</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Water Supply Failure</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:49:43</sys_updated_on>
+            <value>water_supply_failure</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>hvac</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Heating Failure</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:06</sys_updated_on>
+            <value>heating_failure</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>hvac</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cooling Failure</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:23</sys_updated_on>
+            <value>cooling_failure</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>hvac</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ventilation Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:13</sys_updated_on>
+            <value>ventilation_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>hvac</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Temperature Control Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:32</sys_updated_on>
+            <value>temperature_control_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>structural</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Door/Lock Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>13</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:42</sys_updated_on>
+            <value>door_lock_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>structural</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Window Fault</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>14</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:12</sys_updated_on>
+            <value>window_fault</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>structural</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ceiling/Wall Damage</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>15</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:03</sys_updated_on>
+            <value>ceiling_wall_damage</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>structural</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Flooring Damage</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>16</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:50:50</sys_updated_on>
+            <value>flooring_damage</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>other</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Furniture Damage</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>17</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:21</sys_updated_on>
+            <value>furniture_damage</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>other</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cleaning Issue</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>18</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:48</sys_updated_on>
+            <value>cleaning_issue</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>other</dependent_value>
+            <element>fault_subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Pest Control</label>
+            <language>en</language>
+            <name>x_1951923_facili_0_facilities_repair</name>
+            <sequence>19</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-21 13:45:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-21 13:51:56</sys_updated_on>
+            <value>pest_control</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

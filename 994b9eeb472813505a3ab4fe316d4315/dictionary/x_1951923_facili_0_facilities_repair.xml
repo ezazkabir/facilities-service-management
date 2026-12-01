@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6209d73b476c93505a3ab4fe316d4362" extends="task" label="Facilities Repair" max_length="40" name="x_1951923_facili_0_facilities_repair" type="collection">
+        <element choice="1" label="Fault Category" max_length="255" name="fault_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Electrical" sequence="0" value="electrical"/>
+                <element inactive_on_update="false" label="Structural" sequence="3" value="structural"/>
+                <element inactive_on_update="false" label="Other" sequence="4" value="other"/>
+                <element inactive_on_update="false" label="Plumbing" sequence="1" value="plumbing"/>
+                <element inactive_on_update="false" label="HVAC" sequence="2" value="hvac"/>
+            </choice>
+        </element>
+        <element label="Workaround Available" max_length="40" name="workaround_available" type="boolean"/>
+        <element label="Estimated Cost" max_length="38" name="estimated_cost" type="decimal"/>
+        <element label="Emergency" max_length="40" name="emergency" type="boolean"/>
+        <element choice="3" default="none" label="Safety Risk" max_length="40" name="safety_risk" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Potential hazard" sequence="1" value="potential_hazard"/>
+                <element inactive_on_update="false" label="Immediate danger" sequence="2" value="immediate_danger"/>
+                <element inactive_on_update="false" label="None" sequence="0" value="none"/>
+            </choice>
+        </element>
+        <element choice="1" label="Affected Area" max_length="40" name="affected_area" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Single room" sequence="0" value="single_room"/>
+                <element inactive_on_update="false" label="Multiple rooms/department" sequence="1" value="multiple_rooms_department"/>
+                <element inactive_on_update="false" label="Entire building" sequence="2" value="entire_building"/>
+            </choice>
+        </element>
+        <element choice="1" dependent="fault_category" dependent_on_field="fault_category" label="Fault Subcategory" max_length="40" name="fault_subcategory" type="choice" use_dependent_field="true">
+            <choice>
+                <element dependent_value="plumbing" inactive_on_update="false" label="Toilet Fault" sequence="7" value="toilet_fault"/>
+                <element dependent_value="electrical" inactive_on_update="false" label="Socket/Switch Fault" sequence="3" value="socket_switch_fault"/>
+                <element dependent_value="hvac" inactive_on_update="false" label="Cooling Failure" sequence="10" value="cooling_failure"/>
+                <element dependent_value="structural" inactive_on_update="false" label="Window Fault" sequence="14" value="window_fault"/>
+                <element dependent_value="plumbing" inactive_on_update="false" label="Blocked Drain" sequence="6" value="blocked_drain"/>
+                <element dependent_value="structural" inactive_on_update="false" label="Door/Lock Fault" sequence="13" value="door_lock_fault"/>
+                <element dependent_value="hvac" inactive_on_update="false" label="Heating Failure" sequence="9" value="heating_failure"/>
+                <element dependent_value="other" inactive_on_update="false" label="Furniture Damage" sequence="17" value="furniture_damage"/>
+                <element dependent_value="plumbing" inactive_on_update="false" label="Water Leak" sequence="5" value="water_leak"/>
+                <element dependent_value="hvac" inactive_on_update="false" label="Temperature Control Fault" sequence="12" value="temperature_control_fault"/>
+                <element dependent_value="electrical" inactive_on_update="false" label="Power Outage" sequence="2" value="power_outage"/>
+                <element dependent_value="plumbing" inactive_on_update="false" label="Water Supply Failure" sequence="8" value="water_supply_failure"/>
+                <element dependent_value="structural" inactive_on_update="false" label="Flooring Damage" sequence="16" value="flooring_damage"/>
+                <element dependent_value="other" inactive_on_update="false" label="Pest Control" sequence="19" value="pest_control"/>
+                <element dependent_value="electrical" inactive_on_update="false" label="Lighting Failure" sequence="0" value="lighting_failure"/>
+                <element dependent_value="electrical" inactive_on_update="false" label="Wiring Fault" sequence="4" value="wiring_fault"/>
+                <element dependent_value="hvac" inactive_on_update="false" label="Ventilation Fault" sequence="11" value="ventilation_fault"/>
+                <element dependent_value="other" inactive_on_update="false" label="Other Fault" sequence="1" value="other_fault"/>
+                <element dependent_value="structural" inactive_on_update="false" label="Ceiling/Wall Damage" sequence="15" value="ceiling_wall_damage"/>
+                <element dependent_value="other" inactive_on_update="false" label="Cleaning Issue" sequence="18" value="cleaning_issue"/>
+            </choice>
+        </element>
+        <element choice="1" label="Resolution Code" max_length="40" name="resolution_code" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Repaired" sequence="0" value="repaired"/>
+                <element inactive_on_update="false" label="Duplicate Report" sequence="4" value="duplicate_report"/>
+                <element inactive_on_update="false" label="Unable to Repair" sequence="5" value="unable_to_repair"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="Equipment Replaced" sequence="1" value="equipment_replaced"/>
+                <element inactive_on_update="false" label="Workaround Provided" sequence="2" value="workaround_provided"/>
+                <element inactive_on_update="false" label="No Fault Found" sequence="3" value="no_fault_found"/>
+            </choice>
+        </element>
+        <element label="Emergency Reason" max_length="40" name="emergency_reason" type="string"/>
+        <element choice="3" label="Intake Channel" max_length="40" name="intake_channel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Manual" sequence="2" value="manual"/>
+                <element inactive_on_update="false" label="Record Producer" sequence="0" value="record_producer"/>
+                <element inactive_on_update="false" label="Virtual Agent" sequence="1" value="virtual_agent"/>
+            </choice>
+        </element>
+        <element label="Requested For" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="Duplicate Of" max_length="32" name="duplicate_of" reference="x_1951923_facili_0_facilities_repair" type="reference"/>
+        <element label="Priority Override Justification" max_length="200" name="priority_override_justification" type="string"/>
+        <element label="Related Problem" max_length="32" name="related_problem" reference="problem" type="reference"/>
+    </element>
+</database>
