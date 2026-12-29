@@ -2,6 +2,8 @@
 
 **ServiceNow Scoped Application | Release 1.0.0**
 
+
+**Portfolio case study:** [View the full FSM case study, screenshots and test evidence](https://ezazkabir.com/projects/facilities-service-management/index.html)
 A custom ServiceNow application for managing facilities repair requests, automated prioritisation, technician assignment, service-level tracking and recurring-fault investigation.
 
 Built in a ServiceNow Personal Developer Instance (PDI) to demonstrate practical application development, ITSM principles, platform administration, security, testing and release management.
