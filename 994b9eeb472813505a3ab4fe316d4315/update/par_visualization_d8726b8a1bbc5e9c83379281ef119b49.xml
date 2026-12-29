@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</macroponent>
+        <name>FSM - Repairs by State</name>
+        <properties>{"applyDateRange":false,"bareBorder":false,"colorConfig":{"type":"default"},"configVersion":"23.0.0-ci-SNAPSHOT","dataLabelsType":"value","dataPassthrough":null,"dataSources":[{"allowRealTime":true,"dataCategories":["group","simple","trend"],"filterQuery":"","id":"dGFibGV4XzE5NTE5MjNfZmFjaWxpXzBfZmFjaWxpdGllc19yZXBhaXIxNzk1ODc3NzYzNjQyNDkwOTMyNjkuMjYzNjA1MTg=","reportSourceSysId":null,"isDatabaseView":false,"label":null,"preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"sourceType":"table","tableOrViewName":"x_1951923_facili_0_facilities_repair"}],"dateFormat":"default","emptyStateHeading":"No data available.","emptyStateIllustration":"add-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","followFilters":true,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE5NTE5MjNfZmFjaWxpXzBfZmFjaWxpdGllc19yZXBhaXIxNzk1ODc3NzYzNjQyNDkwOTMyNjkuMjYzNjA1MTg=","groupByField":"state","isChoice":true,"isPaBucket":false,"isRange":false}],"maxNumberOfGroups":12,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":true}],"headerTitle":"FSM - Repairs by State","headerTitleAlignment":null,"titleColor":{"value":null},"showHeader":true,"headerColor":{"value":null},"showBorder":true,"hideMatrixAggregate":false,"legendExpandToFit":false,"legendHorizontalAlignment":"center","metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGV4XzE5NTE5MjNfZmFjaWxpXzBfZmFjaWxpdGllc19yZXBhaXIxNzk1ODc3NzYzNjQyNDkwOTMyNjkuMjYzNjA1MTg=","id":"ZEdGaWJHVjRYekU1TlRFNU1qTmZabUZqYVd4cFh6QmZabUZqYVd4cGRHbGxjMTl5WlhCaGFYSXhOemsxT0RjM056WXpOalF5TkRrd09UTXlOamt1TWpZek5qQTFNVGc9MTc5NTg3Nzc2MzY0MzkyMjk5NTQxLjY0NDM1NjUy","numberFormat":{"customFormat":true,"rounding":"HALF_UP","decimalPrecision":0,"abbreviationEnabled":false,"numberInTooltipsEnabled":true,"thousandSeparatorEnabled":true}}],"newReporting":false,"numberOfPeriods":2,"period":"M","registerOrientation":"horizontal","registerPosition":"bottom","scoreType":null,"showAbsolutePeriod":false,"showChange":false,"showChangeFrom":"previous","showChangePercentage":false,"showComment":false,"showConfidenceBand":false,"showDataLabels":false,"showDataPassthrough":false,"showFilterIcon":true,"showFirstGroupAggregate":false,"showForecast":false,"showForecastRange":false,"showGapPercentage":false,"showHeaderSeparator":true,"showMaximumRange":false,"showMetricLabel":false,"showRegister":true,"showRegisterOnSameLine":false,"showRegisterPercentage":true,"showRegisterValue":true,"showSecondGroupAggregate":false,"showSparkline":false,"showSubAggregate":false,"showTarget":false,"showThreshold":false,"showTotalAggregate":false,"showTrend":false,"sortBy":"value","sortByOrder":"desc","telemetry":"null","trendBy":null,"truncationType":"start","wrapTitle":true,"showDataTable":false,"description":null,"componentId":"pqbxcqjn","filterPerMetric":[{"metricId":"ZEdGaWJHVjRYekU1TlRFNU1qTmZabUZqYVd4cFh6QmZabUZqYVd4cGRHbGxjMTl5WlhCaGFYSXhOemsxT0RjM056WXpOalF5TkRrd09UTXlOamt1TWpZek5qQTFNVGc9MTc5NTg3Nzc2MzY0MzkyMjk5NTQxLjY0NDM1NjUy","value":true}]}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","message":"FSM - Repairs by State","code":"PAR_COMPONENT.d8726b8a1bbc5e9c83379281ef119b49"},{"comment":"","message":"No data available.","code":"PAR_COMPONENT.d8726b8a1bbc5e9c83379281ef119b49"}]</required_translations>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 14:30:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d8726b8a1bbc5e9c83379281ef119b49</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>FSM - Repairs by State</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>par_visualization_d8726b8a1bbc5e9c83379281ef119b49</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 14:56:09</sys_updated_on>
+        <type>donut</type>
+    </par_visualization>
+</record_update>

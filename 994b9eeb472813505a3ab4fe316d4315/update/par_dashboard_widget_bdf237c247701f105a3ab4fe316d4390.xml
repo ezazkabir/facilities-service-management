@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">157f6fca47301f105a3ab4fe316d4340</canvas>
+        <component display_value="Vertical bar">23051643b7e03010097cb81cde11a910</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","yAxisHidden":false,"yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"xAxisTruncationType":"end","yAxisStyle":"clean","showDataLabels":false,"dataLabelPosition":"above","showStackedValues":"none","showOverlappingLabels":false,"newReporting":false,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":null,"sourceType":"table","tableOrViewName":"task_sla","filterQuery":"slaSTARTSWITHFSM -^has_breached=true","reportSourceSysId":null,"preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV0YXNrX3NsYTE3OTU4Nzc3NjA0MTI2MzIwNDkzOC41NjkzMzYzOQ==","dataCategories":["trend","group","simple"]}],"headerTitle":"FSM - Breached SLAs","headerTitleAlignment":null,"showHeader":true,"titleColor":{"value":null},"headerColor":{"value":null},"showBorder":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"bareBorder":false,"telemetry":"null","showDataPassthrough":false,"metrics":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTU4Nzc3NjA0MTI2MzIwNDkzOC41NjkzMzYzOQ==","id":"ZEdGaWJHVjBZWE5yWDNOc1lURTNPVFU0TnpjM05qQTBNVEkyTXpJd05Ea3pPQzQxTmprek16WXpPUT09MTc5NTg3Nzc2MDQxMjk2NzQwODguNTQ2OTI1MzI=","label":null,"aggregateFunction":"COUNT","aggregateField":null,"axisId":"primary","numberFormat":{"customFormat":true,"rounding":"HALF_UP","decimalPrecision":0,"abbreviationEnabled":true,"numberInTooltipsEnabled":true,"thousandSeparatorEnabled":true},"durationFormat":null}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTU4Nzc3NjA0MTI2MzIwNDkzOC41NjkzMzYzOQ==","groupByField":"sla","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":12,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":true,"disableRanges":false}],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","period":"M","dateFormat":"default","yAxisTitle":null,"xAxisTitle":null,"yAxisFrom":null,"yAxisTo":null,"showDataTable":false,"description":null,"showLegend":false,"showLegendValue":false,"legendExpandToFit":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","chartVariation":"grouped","colorConfig":{"type":"default"},"componentId":"bup32ynp","filterPerMetric":[{"metricId":"ZEdGaWJHVjBZWE5yWDNOc1lURTNPVFU0TnpjM05qQTBNVEkyTXpJd05Ea3pPQzQxTmprek16WXpPUT09MTc5NTg3Nzc2MDQxMjk2NzQwODguNTQ2OTI1MzI=","value":true}]}</component_props>
+        <h>12</h>
+        <name>FSM - Breached SLAs</name>
+        <required_translations>[{"comment":"","message":"FSM - Breached SLAs","code":"PAR_DASHBOARD.157f6fca47301f105a3ab4fe316d4340.bdf237c247701f105a3ab4fe316d4390"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.157f6fca47301f105a3ab4fe316d4340.bdf237c247701f105a3ab4fe316d4390"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.157f6fca47301f105a3ab4fe316d4340.bdf237c247701f105a3ab4fe316d4390"}]</required_translations>
+        <stored_component display_value="FSM - Breached SLAs">4de1ec9f0ae386f13c3ab1924d26ab25</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 14:59:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bdf237c247701f105a3ab4fe316d4390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FSM - Breached SLAs</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>par_dashboard_widget_bdf237c247701f105a3ab4fe316d4390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 14:59:55</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props/>
+        <x>12</x>
+        <y>24</y>
+    </par_dashboard_widget>
+</record_update>

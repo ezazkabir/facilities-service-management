@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>fsm_create_problem</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>!current.isNewRecord() &amp;&amp; gs.nil(current.getValue('related_problem')) &amp;&amp; current.canWrite()</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_icon/>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_button_icon/>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Create Problem</name>
+        <onclick/>
+        <order>200</order>
+        <script><![CDATA[
+(function executeAction() {
+
+    // Prevent creating a second Problem.
+    if (!gs.nil(current.getValue('related_problem'))) {
+        gs.addErrorMessage(
+            'This repair is already linked to a Problem.'
+        );
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // Verify permissions.
+    if (!current.canWrite()) {
+        gs.addErrorMessage(
+            'You do not have permission to update this repair.'
+        );
+        action.setRedirectURL(current);
+        return;
+    }
+
+    var problem = new GlideRecord('problem');
+
+    if (!problem.canCreate()) {
+        gs.addErrorMessage(
+            'You do not have permission to create Problems.'
+        );
+        action.setRedirectURL(current);
+        return;
+    }
+
+    problem.initialize();
+
+    // Populate initial Problem details.
+    var repairNumber = current.getValue('number');
+    var subject = current.getValue('short_description') ||
+        'Facilities fault investigation';
+
+    problem.setValue(
+        'short_description',
+        'Facilities investigation - ' +
+        repairNumber + ': ' + subject
+    );
+
+    problem.setValue(
+        'description',
+        'Problem investigation initiated from Facilities Repair ' +
+        repairNumber + '.\n\n' +
+        'Fault Category: ' +
+        current.getDisplayValue('fault_category') + '\n' +
+        'Fault Subcategory: ' +
+        current.getDisplayValue('fault_subcategory') + '\n\n' +
+        'Investigate the underlying cause and review related repairs.'
+    );
+
+    // Copy configuration item.
+    if (problem.isValidField('cmdb_ci') &&
+        !gs.nil(current.getValue('cmdb_ci'))) {
+
+        problem.setValue(
+            'cmdb_ci',
+            current.getValue('cmdb_ci')
+        );
+    }
+
+    // Create Problem.
+    var problemId = problem.insert();
+
+    if (!problemId) {
+        gs.addErrorMessage('Problem creation failed.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // Link repair to new Problem.
+    current.setValue('related_problem', problemId);
+
+    if (!current.update()) {
+        gs.addErrorMessage(
+            'Problem ' + problem.getValue('number') +
+            ' was created, but the repair link could not be saved. ' +
+            'Please link the Problem manually.'
+        );
+        action.setRedirectURL(current);
+        return;
+    }
+
+    gs.addInfoMessage(
+        'Problem ' + problem.getValue('number') +
+        ' created and linked to repair ' + repairNumber + '.'
+    );
+
+    // Open new Problem.
+    action.setRedirectURL(problem);
+    action.setReturnURL(current);
+
+})();
+]]></script>
+        <show_form_icon_only>false</show_form_icon_only>
+        <show_insert>false</show_insert>
+        <show_list_icon_only>false</show_list_icon_only>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 13:34:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6ed13d3647f813505a3ab4fe316d4306</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create Problem</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>sys_ui_action_6ed13d3647f813505a3ab4fe316d4306</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 13:34:34</sys_updated_on>
+        <table>x_1951923_facili_0_facilities_repair</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

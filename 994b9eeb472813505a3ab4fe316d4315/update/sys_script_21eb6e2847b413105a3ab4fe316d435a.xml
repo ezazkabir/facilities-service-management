@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1951923_facili_0_facilities_repair</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>FSM - Calculate Repair Assessment</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[
+(function executeRule(current, previous) {
+
+    // Recalculate on insert or when assessment inputs change
+    if (current.operation() === 'update' &&
+        !current.affected_area.changes() &&
+        !current.safety_risk.changes() &&
+        !current.workaround_available.changes()) {
+        return;
+    }
+
+    // Read assessment inputs
+    var area = current.getValue('affected_area');
+    var safety = current.getValue('safety_risk');
+    var workaround = current.getValue('workaround_available');
+
+    // Reject incomplete assessment inputs
+    if (!area || !safety || !workaround) {
+        gs.addErrorMessage('Complete all three repair assessment fields.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    try {
+        // Call reusable assessment logic
+        var result = new FSMRepairAssessment().assess(
+            area, safety, workaround
+        );
+
+        // Populate calculated values
+        current.setValue('impact', result.impact);
+        current.setValue('urgency', result.urgency);
+        current.setValue('priority', result.priority);
+        current.setValue('emergency', result.emergency);
+        current.setValue('emergency_reason',
+            result.emergency ? 'Safety risk reported' : '');
+
+    } catch (e) {
+        gs.error('FSM assessment failed: ' + e.message);
+        gs.addErrorMessage('Unable to calculate repair priority.');
+        current.setAbortAction(true);
+    }
+
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-23 17:59:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>21eb6e2847b413105a3ab4fe316d435a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>FSM - Calculate Repair Assessment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>sys_script_21eb6e2847b413105a3ab4fe316d435a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-23 18:02:48</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=21eb6e2847b413105a3ab4fe316d435a"/>
+</record_update>
