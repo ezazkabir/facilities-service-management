@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="FSM - Facilities Manager Dashboard">517f6bca47301f105a3ab4fe316d43e5</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 15:48:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dd2e3b4a47b01f105a3ab4fe316d43ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>517f6bca47301f105a3ab4fe316d43e5</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>par_dashboard_permission_dd2e3b4a47b01f105a3ab4fe316d43ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 15:48:45</sys_updated_on>
+        <user display_value="FSM Test Manager">045cb38647b01f105a3ab4fe316d4300</user>
+    </par_dashboard_permission>
+</record_update>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6209d73b476c93505a3ab4fe316d4362" extends="task" label="Facilities Repair" max_length="40" name="x_1951923_facili_0_facilities_repair" type="collection">
-        <element choice="1" label="Fault Category" max_length="255" name="fault_category" type="choice">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="6209d73b476c93505a3ab4fe316d4362" extends="task" label="Facilities Repair" max_length="40" name="x_1951923_facili_0_facilities_repair" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Fault Category" max_length="255" name="fault_category" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Electrical" sequence="0" value="electrical"/>
                 <element inactive_on_update="false" label="Structural" sequence="3" value="structural"/>
@@ -9,24 +9,25 @@
                 <element inactive_on_update="false" label="HVAC" sequence="2" value="hvac"/>
             </choice>
         </element>
-        <element label="Workaround Available" max_length="40" name="workaround_available" type="boolean"/>
-        <element label="Estimated Cost" max_length="38" name="estimated_cost" type="decimal"/>
-        <element label="Emergency" max_length="40" name="emergency" type="boolean"/>
-        <element choice="3" default="none" label="Safety Risk" max_length="40" name="safety_risk" type="choice">
+        <element attributes="edge_encryption_enabled=true" label="Workaround Available" max_length="40" name="workaround_available" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Estimated Cost" max_length="38" name="estimated_cost" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Emergency" max_length="40" name="emergency" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="none" label="Safety Risk" max_length="40" name="safety_risk" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Potential hazard" sequence="1" value="potential_hazard"/>
                 <element inactive_on_update="false" label="Immediate danger" sequence="2" value="immediate_danger"/>
                 <element inactive_on_update="false" label="None" sequence="0" value="none"/>
             </choice>
         </element>
-        <element choice="1" label="Affected Area" max_length="40" name="affected_area" type="choice">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Affected Area" max_length="40" name="affected_area" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Single room" sequence="0" value="single_room"/>
+                <element inactive_on_update="false" label="Essential Operational Area." sequence="3" value="essential_area"/>
                 <element inactive_on_update="false" label="Multiple rooms/department" sequence="1" value="multiple_rooms_department"/>
                 <element inactive_on_update="false" label="Entire building" sequence="2" value="entire_building"/>
             </choice>
         </element>
-        <element choice="1" dependent="fault_category" dependent_on_field="fault_category" label="Fault Subcategory" max_length="40" name="fault_subcategory" type="choice" use_dependent_field="true">
+        <element attributes="edge_encryption_enabled=true" choice="1" dependent="fault_category" dependent_on_field="fault_category" label="Fault Subcategory" max_length="40" name="fault_subcategory" type="choice" use_dependent_field="true">
             <choice>
                 <element dependent_value="plumbing" inactive_on_update="false" label="Toilet Fault" sequence="7" value="toilet_fault"/>
                 <element dependent_value="electrical" inactive_on_update="false" label="Socket/Switch Fault" sequence="3" value="socket_switch_fault"/>
@@ -50,7 +51,15 @@
                 <element dependent_value="other" inactive_on_update="false" label="Cleaning Issue" sequence="18" value="cleaning_issue"/>
             </choice>
         </element>
-        <element choice="1" label="Resolution Code" max_length="40" name="resolution_code" type="choice">
+        <element attributes="edge_encryption_enabled=true" choice="3" default="not_assessed" label="Duplicate Review Status" max_length="40" name="duplicate_review_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Confirmed Duplicate" sequence="300" value="confirmed_duplicate"/>
+                <element inactive_on_update="false" label="Not Assessed" sequence="100" value="not_assessed"/>
+                <element inactive_on_update="false" label="Review Required" sequence="200" value="review_required"/>
+                <element inactive_on_update="false" label="Independent Fault" sequence="400" value="independent"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Resolution Code" max_length="40" name="resolution_code" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Repaired" sequence="0" value="repaired"/>
                 <element inactive_on_update="false" label="Duplicate Report" sequence="4" value="duplicate_report"/>
@@ -61,17 +70,25 @@
                 <element inactive_on_update="false" label="No Fault Found" sequence="3" value="no_fault_found"/>
             </choice>
         </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Pending Reason" max_length="40" name="pending_reason" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Awaiting parts" sequence="300" value="awaiting_parts"/>
+                <element inactive_on_update="false" label="Awaiting contractor" sequence="400" value="awaiting_contractor"/>
+                <element inactive_on_update="false" label="Awaiting access" sequence="100" value="awaiting_access"/>
+                <element inactive_on_update="false" label="Awaiting requester" sequence="200" value="awaiting_requester"/>
+            </choice>
+        </element>
         <element label="Emergency Reason" max_length="40" name="emergency_reason" type="string"/>
-        <element choice="3" label="Intake Channel" max_length="40" name="intake_channel" type="choice">
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Intake Channel" max_length="40" name="intake_channel" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Manual" sequence="2" value="manual"/>
                 <element inactive_on_update="false" label="Record Producer" sequence="0" value="record_producer"/>
                 <element inactive_on_update="false" label="Virtual Agent" sequence="1" value="virtual_agent"/>
             </choice>
         </element>
-        <element label="Requested For" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
-        <element label="Duplicate Of" max_length="32" name="duplicate_of" reference="x_1951923_facili_0_facilities_repair" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Requested For" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Duplicate Of" max_length="32" name="duplicate_of" reference="x_1951923_facili_0_facilities_repair" type="reference"/>
         <element label="Priority Override Justification" max_length="200" name="priority_override_justification" type="string"/>
-        <element label="Related Problem" max_length="32" name="related_problem" reference="problem" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Related Problem" max_length="32" name="related_problem" reference="problem" type="reference"/>
     </element>
 </database>

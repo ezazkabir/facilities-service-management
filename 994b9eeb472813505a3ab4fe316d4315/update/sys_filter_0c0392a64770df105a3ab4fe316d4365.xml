@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_filter">
+    <sys_filter action="INSERT_OR_UPDATE">
+        <filter table="x_1951923_facili_0_facilities_repair">duplicate_review_state=review_required^assignment_group=c76073b147f09b105a3ab4fe316d43bc^EQ^ORDERBYnumber<item display_value="Review Required" endquery="false" field="duplicate_review_state" goto="false" newquery="false" operator="=" or="false" value="review_required"/>
+            <item display_table="sys_user_group" display_value="FSM - Triage" endquery="false" field="assignment_group" goto="false" newquery="false" operator="=" or="false" value="c76073b147f09b105a3ab4fe316d43bc"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+            <item endquery="false" field="" goto="false" newquery="false" operator="ORDERBY" or="false" value="number"/>
+        </filter>
+        <group display_value="FSM - Triage" name="FSM - Triage">c76073b147f09b105a3ab4fe316d43bc</group>
+        <last_used/>
+        <mobile>false</mobile>
+        <roles/>
+        <sys_class_name>sys_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 21:17:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0c0392a64770df105a3ab4fe316d4365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FSM - Duplicate Review Queue</sys_name>
+        <sys_package display_value="Facilities Service Management" source="x_1951923_facili_0">994b9eeb472813505a3ab4fe316d4315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Service Management">994b9eeb472813505a3ab4fe316d4315</sys_scope>
+        <sys_update_name>sys_filter_0c0392a64770df105a3ab4fe316d4365</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 21:17:36</sys_updated_on>
+        <table>x_1951923_facili_0_facilities_repair</table>
+        <title>FSM - Duplicate Review Queue</title>
+        <user/>
+    </sys_filter>
+    <sys_translated_text action="delete_multiple" query="documentkey=0c0392a64770df105a3ab4fe316d4365"/>
+</record_update>

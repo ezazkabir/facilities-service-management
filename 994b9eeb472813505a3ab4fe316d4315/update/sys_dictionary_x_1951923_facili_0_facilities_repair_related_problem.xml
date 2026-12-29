@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="related_problem" table="x_1951923_facili_0_facilities_repair">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true,encode_utf8=false</attributes>
         <audit>false</audit>
         <calculation/>
         <choice>0</choice>
